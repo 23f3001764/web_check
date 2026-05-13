@@ -117,21 +117,12 @@ dnspython
 
 ---
 
-## 📸 Screenshots
+## Deployed
 
-> Run the app and scan `https://github.com` or `https://google.com` for a full demo.
-
+>APP is deployed on render you can acess the app by this link https://web-check-p1yh.onrender.com 
+ 
 ---
 
 ## 👤 Author
 
-**Your Name**  
-B.Tech / MCA — Your College  
-📧 your.email@example.com  
-🔗 [LinkedIn](https://linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
-
----
-
-## 📄 License
-
-MIT License — free to use and modify.
+**Sahil Raj**  
